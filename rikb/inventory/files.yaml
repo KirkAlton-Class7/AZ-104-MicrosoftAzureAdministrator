@@ -1,0 +1,19 @@
+revision: 9b6ad3d7c6164fe0de26fdbe21a9141070fd74c3
+total: 95
+root_landmarks:
+  - LICENSE
+  - readme.md
+file_groups:
+  - extension: .png
+    count: 51
+    kind: PNG
+  - extension: .md
+    count: 32
+    kind: Markdown
+  - extension: .yml
+    count: 2
+    kind: YAML
+  - extension: .bicep
+    count: 1
+    kind: Bicep
+reproduce: git ls-tree -r --name-only <revision>
