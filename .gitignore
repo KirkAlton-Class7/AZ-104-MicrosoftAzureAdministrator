@@ -4,3 +4,6 @@
 
 /.vs/ProjectSettings.json
 /.vs/slnx.sqlite
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
